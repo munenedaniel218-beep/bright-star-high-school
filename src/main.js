@@ -1,4 +1,5 @@
 import './style.css'
+import { SpeedInsights } from "@vercel/speed-insights/next"
 
 const menuToggle = document.getElementById('menu-toggle')
 const mobileMenu = document.getElementById('mobile-menu')
